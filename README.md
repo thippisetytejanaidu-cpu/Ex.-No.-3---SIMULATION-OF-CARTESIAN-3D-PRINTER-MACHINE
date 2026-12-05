@@ -47,7 +47,7 @@
 ###   2.	Move the y-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the y-axis assembly.
 ###   3.	Move the z-axis slider or enter the value (within the given range) in the given text box and press/select ENTER. Now observe the movement of the z-axis assembly.
 
-## OUTPUT
+## OUTPUT:
 <img width="1080" height="1066" alt="image" src="https://github.com/user-attachments/assets/fc98672e-cdba-4b34-b9bb-e624d5f9305d" />
 <img width="1080" height="1061" alt="image" src="https://github.com/user-attachments/assets/170584de-f5a8-4aed-b852-73008a59d856" />
 <img width="1080" height="1001" alt="image" src="https://github.com/user-attachments/assets/0f41fa67-36c5-4c5f-ba5b-ccc2ebf9a90f" />
